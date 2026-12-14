@@ -90,15 +90,18 @@ The Streamlit application provides five interactive sections:
 
 ### 1. Dashboard Overview
 
-![Dashboard Overview](reports/images/dashboard_overview.png)
+![Dashboard Overview](<img width="1815" height="864" alt="image" src="https://github.com/user-attachments/assets/23f7561e-baa9-4984-90e3-cbe0fe470b19" />
+)
 
 ### 2. Performance Analysis
 
-![Performance Analysis](reports/images/performance_analysis.png)
+![Performance Analysis](<img width="1811" height="808" alt="image" src="https://github.com/user-attachments/assets/587abe56-63d0-4a0e-b83a-4c32b5ad643d" />
+)
 
 ### 3. Student Score Prediction
 
-![Prediction Dashboard](reports/images/predictions.png)
+![Prediction Dashboard](<img width="1803" height="818" alt="image" src="https://github.com/user-attachments/assets/9bc7d515-5b82-466e-b7f1-b22c0f90bfc9" />
+)
 
 ## 🚀 Live Demo
 
