@@ -102,11 +102,9 @@ The Streamlit application provides five interactive sections:
 
 ## 🚀 Live Demo
 
-**Live Application:** Coming soon — deployment pending.
+**Live Application:** 
 
-<!-- After deploying, replace the line above with:
-[Open Live Dashboard](YOUR_STREAMLIT_APP_URL)
--->
+[Open Live Dashboard]([YOUR_STREAMLIT_APP_URL](https://student-performance-analysis-pewmzm4mb32rkuc4bumx7q.streamlit.app/))
 
 ## 💻 Run Locally
 
