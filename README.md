@@ -104,7 +104,7 @@ The Streamlit application provides five interactive sections:
 
 **Live Application:** 
 
-[Open Live Dashboard]([YOUR_STREAMLIT_APP_URL](https://student-performance-analysis-pewmzm4mb32rkuc4bumx7q.streamlit.app/))
+[Open Live Dashboard](https://student-performance-analysis-pewmzm4mb32rkuc4bumx7q.streamlit.app/)
 
 ## 💻 Run Locally
 
